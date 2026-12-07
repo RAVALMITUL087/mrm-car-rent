@@ -1,0 +1,325 @@
+/* MRM Car Rental website styles */
+
+/* Basic page styles */
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background-color: #f6f5ef;
+  color: #18312e;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* Top menu */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 22px 8%;
+}
+
+.logo {
+  font-size: 28px;
+  font-weight: bold;
+  letter-spacing: -2px;
+}
+
+.logo span {
+  color: #83a64b;
+}
+
+nav a {
+  margin-left: 25px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: #63833b;
+}
+
+/* Welcome section */
+.hero {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  padding: 55px 8% 75px;
+}
+
+.hero-text {
+  flex: 1;
+}
+
+.small-title {
+  color: #668144;
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+h1 {
+  margin: 18px 0;
+  font-size: 54px;
+  line-height: 1.05;
+}
+
+h1 span {
+  color: #668144;
+}
+
+.hero-text > p:not(.small-title) {
+  max-width: 430px;
+  color: #64716c;
+  line-height: 1.7;
+}
+
+.hero-photo {
+  flex: 1;
+  min-height: 370px;
+  border-radius: 5px;
+  background-color: #dce5dc;
+  background-image: url("https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1200&q=80");
+  background-position: center;
+  background-size: cover;
+}
+
+.button {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 14px 20px;
+  border-radius: 3px;
+  background-color: #1e5148;
+  color: white;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.button:hover {
+  background-color: #122f2b;
+}
+
+/* Car choices */
+.content-section {
+  padding: 75px 8%;
+}
+
+h2 {
+  margin: 10px 0;
+  font-size: 38px;
+}
+
+.section-intro {
+  color: #64716c;
+}
+
+.card-row {
+  display: flex;
+  gap: 18px;
+  margin-top: 30px;
+}
+
+.card {
+  flex: 1;
+  padding: 25px;
+  background-color: #fffefa;
+  border: 1px solid #e4e5dc;
+}
+
+.card:nth-child(2) {
+  background-color: #e8eddf;
+}
+
+.car-emoji {
+  margin-bottom: 18px;
+  font-size: 34px;
+}
+
+.card h3 {
+  margin-bottom: 8px;
+  font-size: 22px;
+}
+
+.card p,
+.note {
+  color: #64716c;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.card a {
+  display: inline-block;
+  margin-top: 12px;
+  color: #385a36;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.note {
+  font-size: 11px;
+}
+
+/* Services */
+.services {
+  display: flex;
+  gap: 70px;
+  padding: 75px 12%;
+  background-color: #e9ede5;
+}
+
+.services-copy,
+.service-list {
+  flex: 1;
+}
+
+.services-copy p:not(.small-title) {
+  color: #64716c;
+  line-height: 1.7;
+}
+
+.service {
+  display: flex;
+  gap: 20px;
+  padding: 20px 0;
+  border-bottom: 1px solid #cdd5ca;
+}
+
+.service > span {
+  color: #71885a;
+  font-size: 13px;
+}
+
+.service h3 {
+  margin: 0 0 6px;
+  font-size: 17px;
+}
+
+.service p {
+  margin: 0;
+  color: #64716c;
+  font-size: 13px;
+}
+
+/* About and contact */
+.about {
+  padding: 75px 12%;
+}
+
+.about h2 {
+  max-width: 550px;
+}
+
+.about > p:last-child {
+  max-width: 650px;
+  color: #64716c;
+  line-height: 1.7;
+}
+
+.contact {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 35px;
+  padding: 65px 12%;
+  background-color: #1e5148;
+  color: white;
+}
+
+.contact .small-title {
+  color: #d1ed8d;
+}
+
+.contact h2 {
+  max-width: 440px;
+}
+
+.contact > div:last-child {
+  max-width: 350px;
+}
+
+.contact .note {
+  color: #d5e0da;
+}
+
+.button-light {
+  background-color: #d1ed8d;
+  color: #18312e;
+}
+
+/* Bottom of the page */
+footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding: 22px 8%;
+  background-color: #122f2b;
+  color: #e9ede5;
+}
+
+.footer-logo {
+  font-size: 22px;
+}
+
+footer p {
+  margin: 0;
+  color: #c2cec6;
+  font-size: 12px;
+}
+
+/* Make the page fit smaller screens */
+@media (max-width: 700px) {
+  header {
+    align-items: flex-start;
+    gap: 18px;
+    flex-direction: column;
+  }
+
+  nav a {
+    margin: 0 18px 0 0;
+  }
+
+  .hero,
+  .services,
+  .contact {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .hero {
+    padding-top: 35px;
+  }
+
+  h1 {
+    font-size: 42px;
+  }
+
+  .hero-photo {
+    min-height: 260px;
+  }
+
+  .card-row {
+    flex-direction: column;
+  }
+
+  .services,
+  .about,
+  .contact {
+    padding: 55px 8%;
+  }
+
+  footer {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
